@@ -3,7 +3,7 @@
 <head> 
 </head>
 <body>
-<h1> Rabid Rottweiler Roams Bites Kids In Sherman Oaks </h1>
+<h1> Rabid Rottweiler Bites Kids In Sherman Oaks </h1>
 <p> Several reports prove that a rottweiler, responding to the name of <em> Charles, </em> has apparently bitten three small children in Sherman Oaks earlier this morning. All three of the children have been hospitalized by the vicious attacks of Charles, and further word on their health will be brought shortly.</p>
 <p> Police investigation has located the owner of the stray K9, finding it to be a 12 year old who responds to the nickname <em> RR Coolio </em>  who had been taking care of the dog for a year until the kid decided to bite it. The kid admitted to the biting after a report came out that the rottweiler had a case of rabies, which has now been discovered as caused by the biting.
 <h2> Panic for Parents </h2>
