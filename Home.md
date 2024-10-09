@@ -1,10 +1,10 @@
-[Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io.wiki.git)<!DOCTYPE html>
+[Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io/wiki/News-Hub)<!DOCTYPE html>
 <html>
 <head> Rabid Rottweiller
 </head>
 <body>
 <h1> Rabid Rottweiler Roams Bites Kids In Sherman Oaks </h1>
-<p> Several reports prove that a rottweiler, responding to the name of <em> Charles, </em> has apparently bitten three small children in Sherman Oaks earlier this morning. All three of the children have been hospitalized by the vicious attacks of Charles, and further word on their health will be brought shortly.</p>
+<p> Several reports prove that a rottweiler, responding to the name of <em> Charles, </em> has apparently bitten three small children in Sherman Oaks earlier this morning. All three of the children have been hospitalized by the vicious attacks of Charles, and further word on their health will be brought shortly.</p>[Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io/wiki/News-Hub)
 <p> Police investigation has located the owner of the stray K9, finding it to be a 12 year old who responds to the nickname <em> RR Coolio </em>  who had been taking care of the dog for a year until the kid decided to bite it. The kid admitted to the biting after a report came out that the rottweiler had a case of rabies, which has now been discovered as caused by the biting.
 <h2> Panic for Parents </h2>
 <p> One unfortunate parent of the child who had been bitten by this rabid dog has released a statement to the town of Sherman oaks. The statement reads:
