@@ -1,6 +1,7 @@
-[Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io/wiki/News-Hub)
-[Click Here For Detected Area](https://www.shermanoaksnc.org/assets/photos/7/mce_640a218522896.jpg)
 <!DOCTYPE html>
+[Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io/wiki/News-Hub)
+<br>
+[Click Here For Detected Area](https://www.shermanoaksnc.org/assets/photos/7/mce_640a218522896.jpg)
 <html>
 <head> 
 </head>
