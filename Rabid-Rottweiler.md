@@ -1,7 +1,6 @@
 [Click Here To Go Back](https://github.com/LoganGray-CV/LoganGray-CV.github.io/wiki/News-Hub)<!DOCTYPE html>
 <html>
 <head> 
-<title>Rabid Rottweiller</title>
 </head>
 <body>
 <h1> Rabid Rottweiler Roams Bites Kids In Sherman Oaks </h1>
