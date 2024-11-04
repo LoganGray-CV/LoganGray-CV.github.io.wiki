@@ -17,6 +17,7 @@
             </ul>
         </nav>
     </header>
+<div class="team">
         <div class="member">
             <img src="https://img.freepik.com/premium-photo/wise-old-dog-with-lifetime-stories_889056-35766.jpg" alt="Dog" class="member-photo" width="250" height="250">
             <h2>HiggleBottoms</h2>
@@ -38,9 +39,6 @@
             <p>Doot: Team strategist. Keeps everyone in check. Knows how to get things done. !</p>
         </div>
     </div>
-    <footer>
-        <p>&copy; 2024 Team Fun</p>
-    </footer>
 </body>
 </html>
 <style>
@@ -96,13 +94,5 @@ nav ul li {
 
 .member p {
     padding: 0 10px;
-}
-
-footer {
-    text-align: center;
-    padding: 20px 0;
-    background-color: #4CAF50;
-    color: white;
-    position: relative; 
 }
 </style>
