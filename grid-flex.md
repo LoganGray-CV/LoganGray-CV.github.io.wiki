@@ -1,104 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS Puzzle</title>
-    <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<!-- Grid layout for sections -->
-<div class="grid-container">
-    <header>
-        <h1>Super Snowman Puzzle</h1>
-        <p>Puzzle: Snowmen</p>
-        <p>Date: November 4, 2024</p>
-    </header>
-    <!-- Flex container for the puzzle -->
-    <section class="puzzle-container">
-        <div class="puzzle-piece piece1"></div>
-        <div class="puzzle-piece piece2"></div>
-        <div class="puzzle-piece piece3"></div>
-        <div class="puzzle-piece piece4"></div>
-        <div class="puzzle-piece piece5"></div>
-        <div class="puzzle-piece piece6"></div>
-        <div class="puzzle-piece piece7"></div>
-        <div class="puzzle-piece piece8"></div>
-        <div class="puzzle-piece piece9"></div>
+  <div class="grid-container">
+    <!-- Section 1: Name and Puzzle Name -->
+    <section class="name-and-puzzle">
+      <h1>Snowman Puzzle</h1>
+      <h3>Name: Fraw Steve</h3>
+      <h3>Puzzle: Snowmen</h3>
     </section>
-    <footer>
-        <p>Assignment completed with CSS Grid and Flexbox.</p>
-    </footer>
-</div>
+    <!-- Section 2: Puzzle Container (Flexbox) -->
+    <section class="puzzle-container">
+      <div class="flex-puzzle">
+        <img src="https://github.com/user-attachments/assets/9b36cb3c-fed5-49b3-b619-54ac14afcd72" alt="Puzzle Piece 1" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/dadbe203-665f-4a6d-a844-0ae04d6865ee" alt="Puzzle Piece 2" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/c20f19f5-68f1-4ccf-aea8-25a7b08954e3" alt="Faulty Piece" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/5e81a273-3941-43f0-9701-664ac6aaa435" alt="Puzzle Piece 4" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/dade6eb5-c74c-434d-8403-49d4b57bd634" alt="Puzzle Piece 5" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/27247f36-20bc-43ba-b35f-9d162002936c" alt="Puzzle Piece 6" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/a7cb2d41-4103-4731-91ee-abc4576aeb95" alt="Puzzle Piece 7" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/b625e467-b868-49b1-bb44-7cf39259adb8" alt="Puzzle Piece 10" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/1cd8fec0-d789-4311-96ce-157463ef8ea3" alt="Puzzle Piece 8" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/8e214581-c1d4-4f78-a074-c582c1db5a05" alt="Puzzle Piece 9" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/b625e467-b868-49b1-bb44-7cf39259adb8" alt="Puzzle Piece 10" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/b8c44e76-4bb8-4057-a827-7e2a039d239d" alt="Puzzle Piece 11" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/374c95d4-4e9c-4f52-82b5-72eac83787f7" alt="Puzzle Piece 12" class="puzzle-piece">
+        <img src="https://github.com/user-attachments/assets/d020b48c-76c5-435d-8aea-80a17b7baa78" alt="Puzzle Piece 13" class="puzzle-piece">
+      </div>
+    </section>
+    <!-- Section 3: Date -->
+    <section class="date">
+      <h4>Assignment Date: November 4, 2024</h4>
+    </section>
+  </div>
 </body>
 </html>
 <style>
-{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 .grid-container {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr auto;
-    gap: 20px;
-    padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  padding: 20px;
 }
-header {
-    text-align: center;
-}
-h1 {
-    font-size: 2rem;
-    margin-bottom: 10px;
-}
-p {
-    font-size: 1.2rem;
+.name-and-puzzle {
+  grid-column: 1 / -1;
+  text-align: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
 }
 .puzzle-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e3e3e3;
+  padding: 20px;
+  border-radius: 10px;
+}
+.date {
+  grid-column: 1 / -1;
+  text-align: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+}
+.flex-puzzle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 .puzzle-piece {
-    width: 100px;
-    height: 100px;
-    background-size: cover;
-    background-position: center;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 2px solid #333;
+  border-radius: 5px;
 }
-.piece1 {
-  ;
+.puzzle-piece.faulty {
+  display: none;
 }
-.piece2 {
-   ;
-}
-.piece3 {
-    background-image: url('https://github.com/user-attachments/assets/68f2cb6e-fc91-42be-81ee-076d1cfe8564');
-}
-.piece4 {
-    background-image: url('images/piece4.jpg');
-}
-.piece5 {
-    background-image: url('images/piece5.jpg');
-}
-
-.piece6 {
-    background-image: url('images/piece6.jpg');
-}
-.piece7 {
-    background-image: url('images/piece7.jpg');
-}
-
-.piece8 {
-    background-image: url('images/piece8.jpg');
-}
-.piece9 {
-    background-image: url('images/piece9.jpg');
-    display: none;
-}
-footer {
-    text-align: center;
-    font-size: 1rem;
+h1, p {
+  font-family: 'Arial', sans-serif;
+  color: #333;
 }
 </style>
