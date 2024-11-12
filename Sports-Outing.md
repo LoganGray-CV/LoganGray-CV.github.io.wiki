@@ -9,36 +9,34 @@
         <thead>
             <tr>
                 <th>Round</th>
-                <th>Player 1</th>
-                <th>Player 2</th>
-                <th>Player 3</th>
+                <th>Ricky Domingo</th>
+                <th>Jon Travern</th>
+                <th>Jojo Sewer</th>
             </tr>
         </thead>
         <tbody>
             <tr>
                 <td>1</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">2</td>
+                <td><input type="number" placeholder="Score">4</td>
+                <td><input type="number" placeholder="Score">7</td>
             </tr>
             <tr>
                 <td>2</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">4</td>
+                <td><input type="number" placeholder="Score">5</td>
+                <td><input type="number" placeholder="Score">8</td>
             </tr>
             <tr>
                 <td>3</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">5</td>
+                <td><input type="number" placeholder="Score">5</td>
+                <td><input type="number" placeholder="Score">7</td>
             </tr>
         </tbody>
     </table>
 </body>
 </html>
-File 2: baseball.html
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -50,25 +48,25 @@ File 2: baseball.html
         <thead>
             <tr>
                 <th>Inning</th>
-                <th>Team A</th>
-                <th>Team B</th>
+                <th>Katz</th>
+                <th>Dogz</th>
             </tr>
         </thead>
         <tbody>
             <tr>
                 <td>1</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">2</td>
+                <td><input type="number" placeholder="Score">0</td>
             </tr>
             <tr>
                 <td>2</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">4</td>
+                <td><input type="number" placeholder="Score">0</td>
             </tr>
             <tr>
                 <td>3</td>
-                <td><input type="number" placeholder="Score"></td>
-                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score">7</td>
+                <td><input type="number" placeholder="Score">1</td>
             </tr>
         </tbody>
     </table>
