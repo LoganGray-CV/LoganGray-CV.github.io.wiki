@@ -4,6 +4,82 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <h1>Golf Scorecard</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Round</th>
+                <th>Player 1</th>
+                <th>Player 2</th>
+                <th>Player 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+File 2: baseball.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Baseball Scorecard</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Inning</th>
+                <th>Team A</th>
+                <th>Team B</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><input type="number" placeholder="Score"></td>
+                <td><input type="number" placeholder="Score"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
     <h1>Bowling Scorecard</h1>
     <table>
         <thead>
