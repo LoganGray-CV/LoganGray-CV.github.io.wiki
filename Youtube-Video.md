@@ -48,8 +48,7 @@
     </footer>
 </body>
 </html>
-
-CSS Code (styles.css):
+<style>
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -57,19 +56,15 @@ body {
     background-color: #f4f4f4;
     color: #333;
 }
-
 header {
     background-color: #007BFF;
     color: white;
     text-align: center;
     padding: 20px;
 }
-
 h1 {
     margin: 0;
 }
-
-/* Tutorial Section Styles */
 .tutorial {
     max-width: 800px;
     margin: 20px auto;
@@ -78,42 +73,32 @@ h1 {
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
-
 h2 {
     font-size: 1.5em;
     color: #007BFF;
 }
-
 p {
     line-height: 1.6;
 }
-
 .screenshot {
     text-align: center;
     margin: 20px 0;
 }
-
 .screenshot img {
     max-width: 100%;
     height: auto;
     border-radius: 8px;
 }
-
-/* Preformatted Code Styles */
 pre {
     background-color: #f0f0f0;
     padding: 15px;
     border-radius: 8px;
     overflow-x: auto;
 }
-
-/* Video Embed Styles */
 .video-example {
     text-align: center;
     margin: 40px 0;
 }
-
-/* Footer Styles */
 footer {
     text-align: center;
     padding: 20px;
