@@ -183,7 +183,6 @@
         background-color: #ffeb3b;
         color: #333;
         transform: rotateY(180deg);
-        /* Initially hide the back by rotating it */
         opacity: 0;
         visibility: hidden;
         transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.5s ease;
